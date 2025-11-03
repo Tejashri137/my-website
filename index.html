@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>"Tejashri chaudhari"</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="logo">Tejashri</div>
+    <nav>
+      <ul id="navbar">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+  </header>
+
+  <!-- ===== HOME SECTION ===== -->
+  <section id="home" class="home-section">
+    <div class="home-content">
+      <img src="images/profile.jpg" alt="Your Photo" class="profile-pic">
+      <h1>Hello, I'm <span>Tejashri chaudhari</span></h1>
+      <p>Web Developer | Designer | Student</p>
+      <a href="resume.pdf" class="btn" download>Download Resume</a>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="skills-section">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill">
+        <h3>HTML</h3>
+        <div class="bar"><div class="progress" style="width: 90%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>CSS</h3>
+        <div class="bar"><div class="progress" style="width: 85%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>JavaScript</h3>
+        <div class="bar"><div class="progress" style="width: 75%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="projects-section">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <img src="images/project1.jpg" alt="Project 1">
+        <h3>Hotel Management System</h3>
+        <p>A website to manage hotel bookings and rooms efficiently.</p>
+        <a href="https://github.com/yourusername/hotel-management" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <img src="images/project2.jpg" alt="Project 2">
+        <h3>Portfolio Website</h3>
+        <p>My own responsive portfolio website built using HTML, CSS, and JS.</p>
+        <a href="https://github.com/yourusername/portfolio" target="_blank">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <div class="social-links">
+      <a href="mailto:yourname@gmail.com">📧 Email</a>
+      <a href="https://github.com/yourusername" target="_blank">💻 GitHub</a>
+      <a href="https://linkedin.com/in/yourprofile" target="_blank">🔗 LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Your Name | Built with ❤️ using HTML, CSS & JS</p>
+  </footer>
+
+</body>
+</html>
